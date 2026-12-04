@@ -581,7 +581,7 @@ iptables -A OUTPUT -p tcp --dport 636 -j ACCEPT  # LDAPS
 
 **Process**:
 1. Do NOT open public GitHub issues for security vulnerabilities
-2. Use GitHub Security Advisory: https://github.com/netresearch/raybeam/security/advisories
+2. Use GitHub Security Advisory: https://github.com/lufox-digital/raybeam/security/advisories
 3. Provide detailed reproduction steps
 4. Allow 90 days for remediation before public disclosure
 

@@ -256,11 +256,11 @@ See [Development Guide → Contributing](development.md#contributing) for detail
 
 ### Project Links
 
-- **Repository**: https://github.com/netresearch/raybeam
-- **Issues**: https://github.com/netresearch/raybeam/issues
-- **Discussions**: https://github.com/netresearch/raybeam/discussions
-- **Container Registry**: https://github.com/netresearch/raybeam/pkgs/container/raybeam
-- **Releases**: https://github.com/netresearch/raybeam/releases
+- **Repository**: https://github.com/lufox-digital/raybeam
+- **Issues**: https://github.com/lufox-digital/raybeam/issues
+- **Discussions**: https://github.com/lufox-digital/raybeam/discussions
+- **Container Registry**: https://github.com/lufox-digital/raybeam/pkgs/container/raybeam
+- **Releases**: https://github.com/lufox-digital/raybeam/releases
 
 ## License
 
@@ -268,10 +268,10 @@ Raybeam is released under the MIT License. See [LICENSE](../LICENSE) for details
 
 ## Support
 
-- **Bug Reports**: [GitHub Issues](https://github.com/netresearch/raybeam/issues)
-- **Feature Requests**: [GitHub Discussions](https://github.com/netresearch/raybeam/discussions)
-- **Security Issues**: [Security Advisories](https://github.com/netresearch/raybeam/security/advisories)
+- **Bug Reports**: [GitHub Issues](https://github.com/lufox-digital/raybeam/issues)
+- **Feature Requests**: [GitHub Discussions](https://github.com/lufox-digital/raybeam/discussions)
+- **Security Issues**: [Security Advisories](https://github.com/lufox-digital/raybeam/security/advisories)
 
 ---
 
-**Need help?** Start with the [API Reference](api.md) or [Deployment Guide](deployment.md), or open a [discussion](https://github.com/netresearch/raybeam/discussions).
+**Need help?** Start with the [API Reference](api.md) or [Deployment Guide](deployment.md), or open a [discussion](https://github.com/lufox-digital/raybeam/discussions).

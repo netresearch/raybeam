@@ -325,10 +325,10 @@ server {
 
 ```bash
 # Linux amd64
-wget https://github.com/netresearch/raybeam/releases/latest/download/raybeam-linux-amd64
+wget https://github.com/lufox-digital/raybeam/releases/latest/download/raybeam-linux-amd64
 
 # macOS amd64
-wget https://github.com/netresearch/raybeam/releases/latest/download/raybeam-darwin-amd64
+wget https://github.com/lufox-digital/raybeam/releases/latest/download/raybeam-darwin-amd64
 
 # Make executable
 chmod +x raybeam-*
@@ -605,7 +605,7 @@ Expected response:
 ```json
 {
   "version": "c95e75c",
-  "source": "https://github.com/netresearch/raybeam"
+  "source": "https://github.com/lufox-digital/raybeam"
 }
 ```
 
@@ -828,7 +828,7 @@ curl http://localhost:8080/info
 sudo cp /usr/local/bin/raybeam /usr/local/bin/raybeam.old
 
 # Download new version
-wget https://github.com/netresearch/raybeam/releases/latest/download/raybeam-linux-amd64
+wget https://github.com/lufox-digital/raybeam/releases/latest/download/raybeam-linux-amd64
 chmod +x raybeam-linux-amd64
 
 # Stop service
