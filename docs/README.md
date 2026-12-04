@@ -52,7 +52,7 @@ Welcome to the Raybeam documentation! This directory contains comprehensive guid
    docker run -d \
      -p 8080:8080 \
      -v /var/lib/raybeam:/db \
-     ghcr.io/lufox-digital/raybeam:latest \
+     ghcr.io/netresearch/raybeam:latest \
      raybeam serve \
        -s ldap://ldap.example.com \
        -b "DC=example,DC=com" \

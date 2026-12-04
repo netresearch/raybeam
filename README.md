@@ -60,7 +60,7 @@ By default, all responses will be in plain text (`text/plain`). You can request 
 In order to run Raybeam, you have to have [Docker](https://www.docker.com/) installed and an LDAP server running.
 
 ```bash
-docker run -it -v $PWD/db.bolt:/db.bolt -p 8080:8080 ghcr.io/lufox-digital/raybeam raybeam serve -s ldap://localhost:389 -b ou=users,dc=example,dc=com -u readonly -p readonly -g cn=Admin,ou=groups,dc=example,dc=com
+docker run -it -v $PWD/db.bolt:/db.bolt -p 8080:8080 ghcr.io/netresearch/raybeam raybeam serve -s ldap://localhost:389 -b ou=users,dc=example,dc=com -u readonly -p readonly -g cn=Admin,ou=groups,dc=example,dc=com
 ```
 
 > ℹ️ The database by default lives at `/db.bolt`.
@@ -69,7 +69,7 @@ docker run -it -v $PWD/db.bolt:/db.bolt -p 8080:8080 ghcr.io/lufox-digital/raybe
 
 ### Docker
 
-There is a Docker image available at `ghcr.io/lufox-digital/raybeam`.
+There is a Docker image available at `ghcr.io/netresearch/raybeam`.
 
 ### Docker Compose
 
@@ -80,7 +80,7 @@ version: "3"
 
 services:
   raybeam:
-    image: "ghcr.io/lufox-digital/raybeam:latest"
+    image: "ghcr.io/netresearch/raybeam:latest"
     restart: unless-stopped
     command:
       - "raybeam"
@@ -110,7 +110,7 @@ You can deploy the Raybeam container with Ansible using the following variable w
 ```yaml
 netresearch_docker_containers:
   - name: "raybeam"
-    image: "ghcr.io/lufox-digital/raybeam:latest"
+    image: "ghcr.io/netresearch/raybeam:latest"
     command:
       - "raybeam"
       - "serve"
