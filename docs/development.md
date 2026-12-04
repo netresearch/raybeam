@@ -16,7 +16,7 @@ This guide covers setting up a development environment, project structure, codin
 ### Clone Repository
 
 ```bash
-git clone https://github.com/netresearch/raybeam.git
+git clone https://github.com/lufox-digital/raybeam.git
 cd raybeam
 ```
 
@@ -859,7 +859,7 @@ MAJOR.MINOR.PATCH
 ### Documentation
 - Update deployment guide with Kubernetes examples (#127)
 
-**Full Changelog**: https://github.com/netresearch/raybeam/compare/v1.2.2...v1.2.3
+**Full Changelog**: https://github.com/lufox-digital/raybeam/compare/v1.2.2...v1.2.3
 ```
 
 ## Troubleshooting Development Issues
@@ -908,7 +908,7 @@ export LDAP_READ_PASSWORD=admin
 - [Fiber Framework](https://docs.gofiber.io/)
 - [BoltDB](https://github.com/etcd-io/bbolt)
 - [Cobra CLI](https://github.com/spf13/cobra)
-- [simple-ldap-go](https://github.com/netresearch/simple-ldap-go)
+- [simple-ldap-go](https://github.com/lufox-digital/simple-ldap-go)
 
 ### Security
 
@@ -917,6 +917,6 @@ export LDAP_READ_PASSWORD=admin
 
 ## Contact
 
-- **Issues**: https://github.com/netresearch/raybeam/issues
-- **Discussions**: https://github.com/netresearch/raybeam/discussions
-- **Security**: https://github.com/netresearch/raybeam/security/advisories
+- **Issues**: https://github.com/lufox-digital/raybeam/issues
+- **Discussions**: https://github.com/lufox-digital/raybeam/discussions
+- **Security**: https://github.com/lufox-digital/raybeam/security/advisories

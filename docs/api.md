@@ -66,7 +66,7 @@ Returns version and repository information.
 ```json
 {
   "version": "c95e75c",
-  "source": "https://github.com/netresearch/raybeam"
+  "source": "https://github.com/lufox-digital/raybeam"
 }
 ```
 

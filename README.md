@@ -1,16 +1,16 @@
 # Raybeam
 
-[![Template Drift](https://github.com/netresearch/raybeam/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/netresearch/raybeam/actions/workflows/check-template-drift.yml)
-[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2F99A4?logo=github)](https://github.com/netresearch/.github/tree/main/templates/go-app)
+[![Template Drift](https://github.com/lufox-digital/raybeam/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/lufox-digital/raybeam/actions/workflows/check-template-drift.yml)
+[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2F99A4?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/netresearch/raybeam.svg)](https://pkg.go.dev/github.com/netresearch/raybeam)
-[![CI Status](https://github.com/netresearch/raybeam/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/raybeam/actions/workflows/ci.yml)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/netresearch/raybeam)](https://go.dev/dl/)
+[![CI Status](https://github.com/lufox-digital/raybeam/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/raybeam/actions/workflows/ci.yml)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/lufox-digital/raybeam)](https://go.dev/dl/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Latest Release](https://img.shields.io/github/v/release/netresearch/raybeam)](https://github.com/netresearch/raybeam/releases)
+[![Latest Release](https://img.shields.io/github/v/release/lufox-digital/raybeam)](https://github.com/lufox-digital/raybeam/releases)
 [![Renovate enabled](https://img.shields.io/badge/renovate-enabled-brightgreen.svg)](https://renovatebot.com/)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/netresearch/raybeam/graphs/commit-activity)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/netresearch/raybeam/pulls)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/lufox-digital/raybeam/graphs/commit-activity)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/lufox-digital/raybeam/pulls)
 
 Raybeam is a simple public key store written in [Go](https://go.dev/) and currently only supports storing SSH public
 keys.
@@ -105,7 +105,7 @@ services:
 
 #### Ansible
 
-You can deploy the Raybeam container with Ansible using the following variable when using [netresearch.docker_containers](https://github.com/netresearch/ansible_role_docker_containers):
+You can deploy the Raybeam container with Ansible using the following variable when using [netresearch.docker_containers](https://github.com/lufox-digital/ansible_role_docker_containers):
 
 ```yaml
 netresearch_docker_containers:
@@ -138,7 +138,7 @@ netresearch_docker_containers:
     restart_policy: unless-stopped
 ```
 
-> ℹ For more information, please refer to the [documentation of netresearch.docker_containers](https://github.com/netresearch/ansible_role_docker_containers#container-definition).
+> ℹ For more information, please refer to the [documentation of netresearch.docker_containers](https://github.com/lufox-digital/ansible_role_docker_containers#container-definition).
 
 ## Documentation
 

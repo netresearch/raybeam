@@ -4,7 +4,7 @@ import (
 	"runtime/debug"
 )
 
-const Repository = "https://github.com/netresearch/raybeam"
+const Repository = "https://github.com/lufox-digital/raybeam"
 
 // Version is the release tag or VCS-derived commit SHA. Populated by
 // main.init via ldflags on tagged releases; falls back to

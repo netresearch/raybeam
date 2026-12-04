@@ -29,8 +29,8 @@ FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0
 # OCI image annotations (dynamic labels — created/version/revision — are
 # added by docker/metadata-action inside build-container.yml).
 LABEL org.opencontainers.image.title="raybeam" \
-      org.opencontainers.image.source="https://github.com/netresearch/raybeam" \
-      org.opencontainers.image.vendor="Netresearch DTT GmbH" \
+      org.opencontainers.image.source="https://github.com/lufox-digital/raybeam" \
+      org.opencontainers.image.vendor="Lufox Digital GmbH" \
       org.opencontainers.image.licenses="MIT"
 
 COPY --from=binary-selector /usr/bin/raybeam /bin/raybeam
