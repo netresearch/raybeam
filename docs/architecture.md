@@ -491,7 +491,7 @@ Layer 5: Storage Security
 ```yaml
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:latest
+    image: ghcr.io/lufox-digital/raybeam:latest
     volumes:
       - /var/lib/raybeam:/raybeam/data
     environment:

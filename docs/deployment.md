@@ -41,7 +41,7 @@ docker run -d \
   --name raybeam \
   -p 8080:8080 \
   -v /var/lib/raybeam:/db \
-  ghcr.io/netresearch/raybeam:latest \
+  ghcr.io/lufox-digital/raybeam:latest \
   raybeam serve \
     -d /db/db.bolt \
     -s ldap://ldap.example.com:389 \
@@ -60,7 +60,7 @@ version: "3.8"
 
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:latest
+    image: ghcr.io/lufox-digital/raybeam:latest
     container_name: raybeam
     restart: unless-stopped
     command:
@@ -197,7 +197,7 @@ version: "3.8"
 
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:latest
+    image: ghcr.io/lufox-digital/raybeam:latest
     container_name: raybeam
     restart: unless-stopped
     command:
@@ -448,7 +448,7 @@ spec:
     spec:
       containers:
       - name: raybeam
-        image: ghcr.io/netresearch/raybeam:latest
+        image: ghcr.io/lufox-digital/raybeam:latest
         args:
           - "raybeam"
           - "serve"
@@ -802,9 +802,11 @@ See [Security Documentation](security.md) for comprehensive security guidance.
 
 ### Docker Upgrade
 
+The image moved from `ghcr.io/netresearch/raybeam` to `ghcr.io/lufox-digital/raybeam` with the organisation rename on 2026-12-04. Change the image name in your Compose file once; `docker compose up` starts the image named there, not the one you pulled.
+
 ```bash
 # Pull latest image
-docker pull ghcr.io/netresearch/raybeam:latest
+docker pull ghcr.io/lufox-digital/raybeam:latest
 
 # Stop current container
 docker compose stop raybeam
@@ -853,7 +855,7 @@ curl http://localhost:8080/info
 # docker-compose.dev.yml
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:latest
+    image: ghcr.io/lufox-digital/raybeam:latest
     ports:
       - "8080:8080"
     command:
@@ -879,7 +881,7 @@ services:
 # docker-compose.staging.yml
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:v1.2.3  # Pinned version
+    image: ghcr.io/lufox-digital/raybeam:v1.2.3  # Pinned version
     networks:
       - staging-traefik
     labels:
@@ -892,7 +894,7 @@ services:
 # docker-compose.prod.yml
 services:
   raybeam:
-    image: ghcr.io/netresearch/raybeam:v1.2.3  # Pinned version
+    image: ghcr.io/lufox-digital/raybeam:v1.2.3  # Pinned version
     restart: always
     networks:
       - prod-traefik
